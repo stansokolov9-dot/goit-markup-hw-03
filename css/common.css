@@ -2,23 +2,40 @@ body {
   font-family: "Roboto", sans-serif;
   color: #2e2f42;
   background-color: #ffffff;
+  margin: 0;
+}
+
+/* headings & text */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
 }
 
 /* lists */
-
 ul {
   list-style: none;
 }
 
 /* links */
-
 a {
   font-style: normal;
   text-decoration: none;
 }
 
 /* buttons */
-
 button {
   cursor: pointer;
+}
+
+/* helper */
+.container {
+  width: 1158px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
