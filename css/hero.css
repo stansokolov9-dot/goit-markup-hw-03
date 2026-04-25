@@ -10,7 +10,8 @@
   letter-spacing: 0.02em;
   text-align: center;
   color: #ffffff;
-  margin-bottom: 48px;
+  max-width: 496px;
+  margin: 0 auto 48px;
 }
 .hero-btn {
   background: #4d5ae5;

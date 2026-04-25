@@ -27,7 +27,7 @@
   clip-path: inset (100%);
   margin: -1px;
 }
-.section-features ul {
+.features-list {
   display: flex;
   gap: 24px;
 }

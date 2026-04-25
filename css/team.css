@@ -9,6 +9,10 @@
 .team-list li {
   background: #ffffff;
   width: 264px;
+  border-radius: 0 0 4px 4px;
+}
+.team-list img {
+  display: block;
 }
 .team-title {
   font-family: "Roboto";
@@ -20,7 +24,7 @@
   margin-bottom: 72px;
 }
 .team-card {
-  padding: 32px 0;
+  padding: 32px 16px;
 }
 .name {
   font-family: "Roboto";
