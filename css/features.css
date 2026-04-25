@@ -1,13 +1,33 @@
-.hero-title {
+.section-features {
+  padding: 120px 0;
+}
+.features-title {
   font-family: "Roboto";
   font-weight: 500;
   font-size: 20px;
-  line-height: 1.20;
+  line-height: 1.2;
   letter-spacing: 0.02em;
+  margin-bottom: 8px;
 }
-.hero-text {
+.features-text {
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #434455;
+}
+.sr-only {
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  border: 0;
+  padding: 0;
+  clip: rect (0 0 0 0);
+  clip-path: inset (100%);
+  margin: -1px;
+}
+.section-features ul {
+  display: flex;
+  gap: 24px;
 }

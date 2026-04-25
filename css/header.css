@@ -1,3 +1,11 @@
+.section-header {
+  border-bottom: 1px solid #e7e9fc;
+}
+.section-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
 .web {
   color: #4d5ae5;
 }
@@ -10,7 +18,19 @@
   letter-spacing: 0.03em;
   color: #2e2f42;
 }
+.header-left {
+  display: flex;
+  gap: 76px;
+  align-items: center;
+}
+.nav ul {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
 .header-link {
+  display: block;
+  padding: 24px 0;
   font-family: "Roboto";
   font-weight: 500;
   font-size: 16px;
@@ -24,15 +44,22 @@
 .header-link:focus {
   color: #404bbf;
 }
+.address ul {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+}
 .header-contact {
+  display: block;
+  padding: 24px 0;
   font-size: 16px;
   line-height: 1.5;
   letter-spacing: 0.02em;
   color: #434455;
 }
 .header-contact:hover {
-  color:#404BBF;
+  color: #404bbf;
 }
 .header-contact:focus {
-  color:#404BBF;
+  color: #404bbf;
 }
