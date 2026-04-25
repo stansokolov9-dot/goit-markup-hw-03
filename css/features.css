@@ -31,3 +31,6 @@
   display: flex;
   gap: 24px;
 }
+.features-item {
+  width: 264px;
+}

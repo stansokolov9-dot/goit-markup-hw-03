@@ -3,7 +3,6 @@
 }
 .section-header .container {
   display: flex;
-  justify-content: space-between;
   align-items: center;
 }
 .web {
@@ -43,6 +42,9 @@
 }
 .header-link:focus {
   color: #404bbf;
+}
+.address {
+  margin-left: auto;
 }
 .address ul {
   display: flex;
